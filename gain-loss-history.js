@@ -5,8 +5,8 @@
 window.gainLossHistory = [
   {
     "date": "2026-12-16",
-    "gainLoss": -149213.81,
-    "dailyGainLoss": -14319.46
+    "gainLoss": -125991.52,
+    "dailyGainLoss": 23456.63
   },
   {
     "date": "2026-12-15",
