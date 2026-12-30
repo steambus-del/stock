@@ -569,5 +569,6 @@ window.sharedTransactions = [
     { date: "2026-12-9", type: "buy", symbol: "TSM", shares: 0.5907, price: 338.56},
     { date: "2026-12-9", type: "buy", symbol: "TSM", shares: 0.1476, price: 338.59},
     { date: "2026-12-17", type: "sell", symbol: "TSM", shares: 68.1489, price: 352.17},
-    { date: "2026-12-18", type: "sell", symbol: "TSM", shares: 851.2441, price: 355.84}
+    { date: "2026-12-18", type: "sell", symbol: "TSM", shares: 851.2441, price: 355.84},
+    { date: "2026-12-30", type: "buy", symbol: "TSM", shares: 292.0845, price: 342.37}
 ];
